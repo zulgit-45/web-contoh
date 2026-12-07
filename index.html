@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zulkarnain — Portofolio &amp; Biodata</title>
+  <meta
+    name="description"
+    content="Website portofolio dan biodata pribadi Zulkarnain — Mahasiswa Teknik Informatika, Web Developer, dan UI/UX Enthusiast."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Pill Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#home" class="brand" aria-label="Beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 10C6 7.79086 7.79086 6 10 6H26C28.2091 6 30 7.79086 30 10V16H22V14H14V26H6V10Z" fill="#e0ad22" />
+            <path d="M14 16H30V26C30 28.2091 28.2091 30 26 30H14V16Z" fill="#4aa3ab" />
+            <circle cx="22" cy="23" r="3.5" fill="#fbf4de" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ZULKARNAIN</span>
+          <span class="brand-sub">PERSONAL PORTFOLIO</span>
+        </span>
+      </a>
+
+      <nav class="pill-nav" aria-label="Navigasi utama">
+        <a href="#home" class="nav-link is-active">HOME</a>
+        <a href="#biodata" class="nav-link">BIODATA</a>
+        <a href="#skills" class="nav-link">SKILLS</a>
+        <a href="#journey" class="nav-link">JOURNEY</a>
+        <a href="#projects" class="nav-link">PROJECTS</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="cta-pill">Contact</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#home" class="mobile-link">HOME</a>
+      <a href="#biodata" class="mobile-link">BIODATA</a>
+      <a href="#skills" class="mobile-link">SKILLS</a>
+      <a href="#journey" class="mobile-link">JOURNEY</a>
+      <a href="#projects" class="mobile-link">PROJECTS</a>
+      <a href="#contact" class="mobile-link mobile-link-cta">CONTACT</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="geo-border geo-border-top" aria-hidden="true"></div>
+      <div class="hero-texture" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="hero-badge">BIODATA &amp; PORTOFOLIO &bull; 2026</span>
+        <h1 class="hero-title">
+          ZULKARNAIN<br />
+          PORTFOLIO
+        </h1>
+        <p class="hero-subtitle">
+          Mahasiswa Ilmu Komputer &bull; Web Developer &bull; Penggemar Desain Antarmuka
+        </p>
+
+        <div class="hero-actions">
+          <a href="#biodata" class="ticket-btn">
+            <span class="ticket-btn-label">Lihat Biodata</span>
+            <span class="ticket-btn-divider" aria-hidden="true"></span>
+            <span class="ticket-btn-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                <circle cx="12" cy="13" r="4" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="geo-border geo-border-bottom" aria-hidden="true"></div>
+    </section>
+
+    <!-- Biodata & About Section -->
+    <section class="section section-cream" id="biodata">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">BIODATA &amp; PROFIL</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+
+        <div class="biodata-layout">
+          <div class="profile-column reveal">
+            <div class="profile-card">
+              <div class="profile-photo-wrap">
+                <img
+                  src="assets/profile.jpg"
+                  alt="Foto profil Zulkarnain"
+                  class="profile-photo"
+                  loading="eager"
+                />
+                <span class="profile-chip">Steady Growth &#10024;</span>
+              </div>
+              <div class="profile-card-footer">
+                <div>
+                  <p class="profile-name">Zulkarnain Pratama</p>
+                  <p class="profile-role">Informatics Student &amp; Frontend Dev</p>
+                </div>
+                <span class="status-dot" title="Tersedia untuk kolaborasi">Aktif</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bio-column reveal">
+            <div class="bio-intro-card">
+              <p class="bio-lead">
+                <em>Halo! Saya Zulkarnain.</em> Seorang mahasiswa yang gemar membangun antarmuka web yang bersih, interaktif, dan fungsional.
+              </p>
+              <p class="bio-body">
+                Saya percaya bahwa website yang baik bukan hanya soal tampilan yang rapi, tapi juga kemudahan bagi siapa pun yang menggunakannya. Di waktu luang, saya suka bereksperimen dengan desain web modern, membuat proyek kecil, dan belajar teknologi baru.
+              </p>
+            </div>
+
+            <div class="biodata-grid-card">
+              <h3 class="biodata-card-heading">Data Diri Singkat</h3>
+              <dl class="biodata-list">
+                <div class="biodata-item">
+                  <dt>Nama Lengkap</dt>
+                  <dd>Zulkarnain Pratama</dd>
+                </div>
+                <div class="biodata-item">
+                  <dt>Nama Panggilan</dt>
+                  <dd>Zul</dd>
+                </div>
+                <div class="biodata-item">
+                  <dt>Tempat, Tgl Lahir</dt>
+                  <dd>Malang, 14 Agustus 2005</dd>
+                </div>
+                <div class="biodata-item">
+                  <dt>Domisili</dt>
+                  <dd>Malang, Jawa Timur</dd>
+                </div>
+                <div class="biodata-item">
+                  <dt>Pendidikan</dt>
+                  <dd>S1 Teknik Informatika</dd>
+                </div>
+                <div class="biodata-item">
+                  <dt>Institusi</dt>
+                  <dd>Universitas Brawijaya</dd>
+                </div>
+                <div class="biodata-item">
+                  <dt>Hobi</dt>
+                  <dd>Ngoding, Desain UI, Fotografi, Bulutangkis</dd>
+                </div>
+                <div class="biodata-item">
+                  <dt>Bahasa</dt>
+                  <dd>Indonesia (Aktif), Inggris (Menengah)</dd>
+                </div>
+                <div class="biodata-item">
+                  <dt>Email</dt>
+                  <dd><a href="mailto:zulkarnain.dev@example.com">zulkarnain.dev@example.com</a></dd>
+                </div>
+                <div class="biodata-item">
+                  <dt>Status</dt>
+                  <dd>Mahasiswa / Terbuka untuk Proyek</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="diamond-divider" aria-hidden="true"></div>
+
+    <!-- Skills & Personal Values Section (Cabinet Values style) -->
+    <section class="section section-cream" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">KEAHLIAN &amp; PRINSIP</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+
+        <div class="values-grid">
+          <article class="value-card reveal">
+            <h3 class="value-title text-gold">Frontend Craft</h3>
+            <p class="value-subtitle">Pixel Meets Performance.</p>
+            <p class="value-desc">
+              Membangun halaman web responsif dengan HTML5, CSS3, JavaScript modern, dan Tailwind CSS agar tetap cepat dan rapi di desktop maupun ponsel.
+            </p>
+            <div class="tag-row">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="value-card reveal">
+            <h3 class="value-title text-teal">UI/UX Design</h3>
+            <p class="value-subtitle">Design with Empathy.</p>
+            <p class="value-desc">
+              Merancang tata letak, hierarki tipografi, dan alur pengguna di Figma agar setiap informasi mudah dibaca serta nyaman dipandang.
+            </p>
+            <div class="tag-row">
+              <span>Figma</span>
+              <span>Wireframing</span>
+              <span>Prototyping</span>
+            </div>
+          </article>
+
+          <article class="value-card reveal">
+            <h3 class="value-title text-gold">Backend Basics</h3>
+            <p class="value-subtitle">Clean Logic, Solid Flow.</p>
+            <p class="value-desc">
+              Memahami dasar pengelolaan server, REST API, serta perancangan database relasional untuk mendukung fitur aplikasi web yang dinamis.
+            </p>
+            <div class="tag-row">
+              <span>Node.js</span>
+              <span>MySQL</span>
+              <span>REST API</span>
+            </div>
+          </article>
+
+          <article class="value-card reveal">
+            <h3 class="value-title text-teal">Feedback-Oriented</h3>
+            <p class="value-subtitle">Reflect, Improve, Repeat.</p>
+            <p class="value-desc">
+              Terbuka terhadap masukan desain maupun kode. Setiap revisi dan review dijadikan kesempatan belajar untuk meningkatkan kualitas karya berikutnya.
+            </p>
+            <div class="tag-row">
+              <span>Code Review</span>
+              <span>Iterasi</span>
+            </div>
+          </article>
+
+          <article class="value-card reveal">
+            <h3 class="value-title text-gold">Collaboration</h3>
+            <p class="value-subtitle">Build Better Together.</p>
+            <p class="value-desc">
+              Terbiasa bekerja dalam tim proyek menggunakan alur kerja Git &amp; GitHub, dokumentasi yang jelas, dan komunikasi yang konstruktif.
+            </p>
+            <div class="tag-row">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Teamwork</span>
+            </div>
+          </article>
+
+          <article class="value-card reveal">
+            <h3 class="value-title text-teal">Excellence</h3>
+            <p class="value-subtitle">Raise the Standard.</p>
+            <p class="value-desc">
+              Menjaga detail kecil mulai dari aksesibilitas, kerapian struktur folder, hingga kecepatan muat halaman sebelum sebuah proyek dirilis.
+            </p>
+            <div class="tag-row">
+              <span>Clean Code</span>
+              <span>A11y</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="diamond-divider" aria-hidden="true"></div>
+
+    <!-- Education & Experience Section (Core Behaviors style) -->
+    <section class="section section-sage-glow" id="journey">
+      <div class="container">
+        <div class="journey-layout">
+          <div class="journey-sticky">
+            <h2 class="journey-heading">
+              PENDIDIKAN &amp;<br />
+              PENGALAMAN
+            </h2>
+            <p class="journey-note">
+              Ringkasan perjalanan akademik, keorganisasian, dan proyek yang membentuk keahlian saya hingga saat ini.
+            </p>
+          </div>
+
+          <div class="journey-list">
+            <article class="journey-card reveal">
+              <div class="journey-card-top">
+                <span class="journey-num">01</span>
+                <span class="journey-period">2023 &ndash; Sekarang</span>
+              </div>
+              <h3 class="journey-title">S1 Teknik Informatika &mdash; Universitas Brawijaya</h3>
+              <p class="journey-desc">
+                <strong><em>Academic Foundation.</em></strong> Mempelajari algoritma, struktur data, pemrograman berorientasi objek, basis data, serta pengembangan aplikasi berbasis web dan antarmuka pengguna.
+              </p>
+              <div class="journey-line" aria-hidden="true"></div>
+            </article>
+
+            <article class="journey-card reveal">
+              <div class="journey-card-top">
+                <span class="journey-num">02</span>
+                <span class="journey-period">2024 &ndash; 2025</span>
+              </div>
+              <h3 class="journey-title">Staf Pengembangan Web &mdash; Organisasi Mahasiswa</h3>
+              <p class="journey-desc">
+                <strong><em>Responsible Execution.</em></strong> Berkontribusi dalam pembuatan laman informasi acara, formulir pendaftaran digital, dan pemeliharaan tampilan website organisasi agar selalu mutakhir.
+              </p>
+              <div class="journey-line" aria-hidden="true"></div>
+            </article>
+
+            <article class="journey-card reveal">
+              <div class="journey-card-top">
+                <span class="journey-num">03</span>
+                <span class="journey-period">2025 &ndash; Sekarang</span>
+              </div>
+              <h3 class="journey-title">Freelance Web &amp; Landing Page Builder</h3>
+              <p class="journey-desc">
+                <strong><em>Meaningful Impact.</em></strong> Membantu rekan mahasiswa dan pelaku usaha kecil memiliki website profil serta portofolio yang ringan, modern, dan mudah diakses di perangkat apa pun.
+              </p>
+              <div class="journey-line" aria-hidden="true"></div>
+            </article>
+
+            <article class="journey-card journey-card-tilted reveal">
+              <div class="journey-card-top">
+                <span class="journey-num">04</span>
+                <span class="journey-period">2021 &ndash; 2023</span>
+              </div>
+              <h3 class="journey-title">SMA Negeri 1 Malang &mdash; Jurusan MIPA</h3>
+              <p class="journey-desc">
+                <strong><em>Early Curiosity.</em></strong> Mulai mengenal logika pemrograman dasar dan desain grafis melalui ekstrakurikuler komputer serta kepanitiaan acara sekolah.
+              </p>
+              <div class="journey-line" aria-hidden="true"></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase Section (Teal Texture) -->
+    <section class="section section-teal" id="projects">
+      <div class="geo-border geo-border-top" aria-hidden="true"></div>
+      <div class="hero-texture" aria-hidden="true"></div>
+
+      <div class="container container-relative">
+        <div class="section-header section-header-light">
+          <h2 class="section-title">PROYEK PILIHAN</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span class="project-badge">Web Design</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Portal Kegiatan Mahasiswa</h3>
+            <p class="project-desc">
+              Website informasi kabinet dan jadwal kegiatan dengan navigasi pil mengambang, kartu nilai organisasi, dan tata letak responsif.
+            </p>
+            <div class="project-footer">
+              <span class="project-stack">HTML &bull; CSS &bull; Vanilla JS</span>
+              <button type="button" class="project-btn" data-project="Portal Kegiatan Mahasiswa">
+                Detail &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span class="project-badge">Productivity</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3 class="project-title">Tracker Tugas &amp; Jadwal Kuliah</h3>
+            <p class="project-desc">
+              Aplikasi pencatat deadline tugas harian yang berjalan langsung di browser dengan penyimpanan LocalStorage dan filter prioritas.
+            </p>
+            <div class="project-footer">
+              <span class="project-stack">JavaScript &bull; LocalStorage</span>
+              <button type="button" class="project-btn" data-project="Tracker Tugas & Jadwal Kuliah">
+                Detail &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span class="project-badge">Landing Page</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3 class="project-title">Katalog Kedai Kopi Lokal</h3>
+            <p class="project-desc">
+              Landing page menu interaktif untuk kedai kopi di Malang lengkap dengan filter kategori minuman dan tombol pemesanan cepat.
+            </p>
+            <div class="project-footer">
+              <span class="project-stack">Responsive Grid &bull; UI Design</span>
+              <button type="button" class="project-btn" data-project="Katalog Kedai Kopi Lokal">
+                Detail &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="geo-border geo-border-bottom" aria-hidden="true"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-cream" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">KONTAK &amp; SOSIAL MEDIA</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <h3 class="contact-heading">Ayo Berdiskusi atau Berkolaborasi!</h3>
+            <p class="contact-text">
+              Punya ide proyek menarik, butuh teman diskusi soal web development, atau sekadar ingin menyapa? Jangan ragu untuk menghubungi lewat kanal di bawah ini.
+            </p>
+
+            <div class="social-links">
+              <button type="button" class="social-pill" id="copyEmailBtn" data-email="zulkarnain.dev@example.com">
+                <span>Email: zulkarnain.dev@example.com</span>
+                <small>Salin</small>
+              </button>
+              <a href="https://github.com/zulgit-45" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span>GitHub: @zulgit-45</span>
+                <small>Buka &nearr;</small>
+              </a>
+              <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span>Instagram: @zulkarnain.id</span>
+                <small>Buka &nearr;</small>
+              </a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span>LinkedIn: Zulkarnain Pratama</span>
+                <small>Buka &nearr;</small>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-group">
+              <label for="senderName">Nama Kamu</label>
+              <input id="senderName" name="name" type="text" placeholder="Contoh: Budi Santoso" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email</label>
+              <input id="senderEmail" name="email" type="email" placeholder="budi@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Pesan</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tulis pesan singkat..." required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="diamond-divider" aria-hidden="true"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">&copy; 2026 Zulkarnain Pratama &mdash; Portofolio &amp; Biodata Pribadi</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#biodata">Biodata</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#projects">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast / Modal Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
