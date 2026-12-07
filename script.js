@@ -82,6 +82,23 @@ document.addEventListener("DOMContentLoaded", () => {
     revealEls.forEach((el) => el.classList.add("is-visible"));
   }
 
+  // Profile 3D flip card interaction
+  const profileFlipCard = document.getElementById("profileFlipCard");
+  if (profileFlipCard) {
+    const toggleFlip = () => {
+      const flipped = profileFlipCard.classList.toggle("is-flipped");
+      profileFlipCard.setAttribute("aria-pressed", String(flipped));
+    };
+
+    profileFlipCard.addEventListener("click", toggleFlip);
+    profileFlipCard.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleFlip();
+      }
+    });
+  }
+
   // Copy email button
   const copyEmailBtn = document.getElementById("copyEmailBtn");
   if (copyEmailBtn) {

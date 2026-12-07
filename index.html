@@ -112,22 +112,86 @@
 
         <div class="biodata-layout">
           <div class="profile-column reveal">
-            <div class="profile-card">
-              <div class="profile-photo-wrap">
-                <img
-                  src="assets/profile.jpg"
-                  alt="Foto profil Zulkarnain"
-                  class="profile-photo"
-                  loading="eager"
-                />
-                <span class="profile-chip">Steady Growth &#10024;</span>
-              </div>
-              <div class="profile-card-footer">
-                <div>
-                  <p class="profile-name">Zulkarnain Pratama</p>
-                  <p class="profile-role">Informatics Student &amp; Frontend Dev</p>
+            <div class="profile-flip-scene">
+              <div
+                class="profile-flip-card"
+                id="profileFlipCard"
+                role="button"
+                tabindex="0"
+                aria-pressed="false"
+                aria-label="Balik kartu profil untuk melihat info singkat"
+              >
+                <!-- Sisi Depan -->
+                <div class="profile-card profile-face profile-face-front">
+                  <div class="profile-photo-wrap">
+                    <img
+                      src="assets/profile.jpg"
+                      alt="Foto profil Zulkarnain"
+                      class="profile-photo"
+                      loading="eager"
+                    />
+                    <span class="flip-hint" aria-hidden="true">&#8635; Balik Kartu</span>
+                    <span class="profile-chip">Steady Growth &#10024;</span>
+                  </div>
+                  <div class="profile-card-footer">
+                    <div>
+                      <p class="profile-name">Zulkarnain Pratama</p>
+                      <p class="profile-role">Informatics Student &amp; Frontend Dev</p>
+                    </div>
+                    <span class="status-dot" title="Tersedia untuk kolaborasi">Aktif</span>
+                  </div>
                 </div>
-                <span class="status-dot" title="Tersedia untuk kolaborasi">Aktif</span>
+
+                <!-- Sisi Belakang (Setema dengan Hero Teal & Gold) -->
+                <div class="profile-card profile-face profile-face-back">
+                  <div class="card-back-texture" aria-hidden="true"></div>
+                  <div class="card-back-inner">
+                    <div class="card-back-top">
+                      <span class="card-back-badge">BIODATA PASS &bull; 2026</span>
+                      <span class="card-back-id">ZUL-01</span>
+                    </div>
+
+                    <div class="card-back-hero">
+                      <span class="card-back-mark" aria-hidden="true">
+                        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M6 10C6 7.79086 7.79086 6 10 6H26C28.2091 6 30 7.79086 30 10V16H22V14H14V26H6V10Z" fill="#e0ad22" />
+                          <path d="M14 16H30V26C30 28.2091 28.2091 30 26 30H14V16Z" fill="#4aa3ab" />
+                          <circle cx="22" cy="23" r="3.5" fill="#fbf4de" />
+                        </svg>
+                      </span>
+                      <h3 class="card-back-title">ZULKARNAIN</h3>
+                      <p class="card-back-motto">
+                        &ldquo;Crescit Eundo &mdash; terus bertumbuh lewat rasa ingin tahu dan karya nyata.&rdquo;
+                      </p>
+                    </div>
+
+                    <div class="card-back-stats">
+                      <div class="back-stat">
+                        <span class="back-stat-label">Fokus</span>
+                        <span class="back-stat-val">Frontend &amp; UI</span>
+                      </div>
+                      <div class="back-stat">
+                        <span class="back-stat-label">Domisili</span>
+                        <span class="back-stat-val">Malang, ID</span>
+                      </div>
+                      <div class="back-stat">
+                        <span class="back-stat-label">Minat</span>
+                        <span class="back-stat-val">Web &amp; Desain</span>
+                      </div>
+                      <div class="back-stat">
+                        <span class="back-stat-label">Favorit</span>
+                        <span class="back-stat-val">Es Kopi Susu</span>
+                      </div>
+                    </div>
+
+                    <div class="card-back-diamond" aria-hidden="true"></div>
+
+                    <div class="card-back-footer">
+                      <span class="card-back-handle">@zulgit-45</span>
+                      <span class="flip-hint flip-hint-back" aria-hidden="true">&#8635; Sisi Depan</span>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
